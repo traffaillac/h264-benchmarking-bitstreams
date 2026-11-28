@@ -1,0 +1,530 @@
+{
+	"streams": {
+		"vod-1080p-natural": {
+			"set": "representative",
+			"weight": 12,
+			"use": "VOD and web video at 1080p (streaming services, YouTube-style ladders, social media): High profile, CABAC, 3 B-frames with pyramid, weighted P, 8x8 transform, 2 s GOP, capped CRF around 5 Mbps, on live action with a moving camera",
+			"encoder": "x264 --preset slow --profile high --level 4.0 --crf 23 --vbv-maxrate 6000 --vbv-bufsize 12000 --keyint 50 --colorprim bt709 --transfer bt709 --colormatrix bt709",
+			"source": {
+				"title": "tractor (TUM)",
+				"frames": "0-239",
+				"terms": "Technische Universitaet Muenchen test sequence, 'Restrictions of use: No restrictions, Copyright: No Copyright' (ReadMe_1080p.txt)"
+			},
+			"width": 1920,
+			"height": 1080,
+			"profile": "High",
+			"level": 40,
+			"fps": "25/1",
+			"frames": 240,
+			"bytes": 7793972,
+			"mbps": 6.49,
+			"sha256": "9e5f919cac42e96b64faa31ec4ca59b1e9a4fd0f44f0ca37111221bb49493104"
+		},
+		"vod-1080p-film": {
+			"set": "representative",
+			"weight": 6,
+			"use": "Same VOD settings on a film at its 1920x800 scope size, as streaming services serve them",
+			"encoder": "x264 --preset slow --profile high --level 4.0 --crf 23 --vbv-maxrate 6000 --vbv-bufsize 12000 --keyint 48 --colorprim bt709 --transfer bt709 --colormatrix bt709",
+			"source": {
+				"title": "Tears of Steel",
+				"frames": "6500-6739",
+				"terms": "(CC) Blender Foundation | mango.blender.org, Creative Commons Attribution 3.0 (https://creativecommons.org/licenses/by/3.0/)"
+			},
+			"width": 1920,
+			"height": 800,
+			"profile": "High",
+			"level": 40,
+			"fps": "24",
+			"frames": 240,
+			"bytes": 4316249,
+			"mbps": 3.45,
+			"sha256": "67b2ba4f5508b6251e0180b4ea0ca0126578ea015206fbbbf385ddbd827153b3"
+		},
+		"vod-1080p-action": {
+			"set": "representative",
+			"weight": 7,
+			"use": "Same VOD settings on hard content (high motion and detail), where the rate cap leaves many coefficients",
+			"encoder": "x264 --preset slow --profile high --level 4.2 --crf 23 --vbv-maxrate 6000 --vbv-bufsize 12000 --keyint 100 --colorprim bt709 --transfer bt709 --colormatrix bt709",
+			"source": {
+				"title": "crowd_run (SVT)",
+				"frames": "0-149",
+				"terms": "SVT test sequence published by VQEG, 'may be redistributed non-commercially' (media.xiph.org/svt/README.txt)"
+			},
+			"width": 1920,
+			"height": 1080,
+			"profile": "High",
+			"level": 42,
+			"fps": "50/1",
+			"frames": 150,
+			"bytes": 2841604,
+			"mbps": 7.58,
+			"sha256": "3c65b1dc67d7beb829cf20ef19cba780fec662ed8be96fb0c544cbd9482b1c54"
+		},
+		"vod-1080p-animation": {
+			"set": "representative",
+			"weight": 10,
+			"use": "Animation at 1080p (flat areas, many skipped blocks), VOD settings",
+			"encoder": "x264 --preset slow --profile high --level 4.0 --crf 23 --vbv-maxrate 6000 --vbv-bufsize 12000 --keyint 48 --colorprim bt709 --transfer bt709 --colormatrix bt709",
+			"source": {
+				"title": "Big Buck Bunny",
+				"frames": "3000-3239",
+				"terms": "(c) copyright 2008, Blender Foundation | www.bigbuckbunny.org, Creative Commons Attribution 3.0 (https://creativecommons.org/licenses/by/3.0/)"
+			},
+			"width": 1920,
+			"height": 1080,
+			"profile": "High",
+			"level": 40,
+			"fps": "24",
+			"frames": 240,
+			"bytes": 3234430,
+			"mbps": 2.59,
+			"sha256": "54f4d29099fbbdcb4897d877aa9c17c930a018e8fa0e5522cd7ab65afa5149ba"
+		},
+		"vod-720p": {
+			"set": "representative",
+			"weight": 10,
+			"use": "720p rendition of adaptive streaming ladders, around 2.5 Mbps",
+			"encoder": "x264 --preset medium --profile high --level 3.2 --crf 23 --vbv-maxrate 3000 --vbv-bufsize 6000 --keyint 100 --colorprim bt709 --transfer bt709 --colormatrix bt709",
+			"source": {
+				"title": "in_to_tree (SVT)",
+				"frames": "0-399",
+				"terms": "SVT test sequence published by VQEG, 'may be redistributed non-commercially' (media.xiph.org/svt/README.txt)"
+			},
+			"width": 1280,
+			"height": 720,
+			"profile": "High",
+			"level": 32,
+			"fps": "50/1",
+			"frames": 400,
+			"bytes": 3279014,
+			"mbps": 3.28,
+			"sha256": "76326530ecb57a5d357bd49d129557f659e190925aaeffef64f27f6325842a3c"
+		},
+		"mobile-360p": {
+			"set": "representative",
+			"weight": 5,
+			"use": "Low rungs of streaming ladders and mobile video: 640x360 Main profile (no 8x8 transform), under 1 Mbps, where per-macroblock and per-frame overheads dominate",
+			"encoder": "x264 --preset medium --profile main --level 3.0 --crf 24 --vbv-maxrate 800 --vbv-bufsize 1600 --keyint 100 --colorprim bt709 --transfer bt709 --colormatrix bt709",
+			"source": {
+				"title": "ducks_take_off (SVT)",
+				"frames": "0-499",
+				"terms": "SVT test sequence published by VQEG, 'may be redistributed non-commercially' (media.xiph.org/svt/README.txt)"
+			},
+			"width": 640,
+			"height": 360,
+			"profile": "Main",
+			"level": 30,
+			"fps": "50/1",
+			"frames": 500,
+			"bytes": 1074415,
+			"mbps": 0.86,
+			"sha256": "49c483aa9d13739e5cebb764f31b3906130f34985185284e2895f2ee3cb72ef4"
+		},
+		"vod-2160p": {
+			"set": "representative",
+			"weight": 8,
+			"use": "4K H.264 streaming and downloads: High profile level 5.1, about 20 Mbps",
+			"encoder": "x264 --preset slow --profile high --level 5.1 --crf 22 --vbv-maxrate 20000 --vbv-bufsize 40000 --keyint 100 --colorprim bt709 --transfer bt709 --colormatrix bt709",
+			"source": {
+				"title": "old_town_cross (SVT)",
+				"frames": "0-79",
+				"terms": "SVT test sequence published by VQEG, 'may be redistributed non-commercially' (media.xiph.org/svt/README.txt)"
+			},
+			"width": 3840,
+			"height": 2160,
+			"profile": "High",
+			"level": 51,
+			"fps": "50/1",
+			"frames": 80,
+			"bytes": 5978641,
+			"mbps": 29.89,
+			"sha256": "f8862f2e4034d4a12e5194372dcbf8b7959c7738325348f24959686f047bd512"
+		},
+		"live-1080p60-game": {
+			"set": "representative",
+			"weight": 10,
+			"use": "Live streaming of games (Twitch/OBS defaults): x264 veryfast, CBR 6 Mbps, 2 B-frames, 1 reference, 2 s keyframe interval",
+			"encoder": "x264 --preset veryfast --profile high --level 4.2 --bitrate 6000 --vbv-maxrate 6000 --vbv-bufsize 6000 --nal-hrd cbr --keyint 120 --bframes 2 --colorprim bt709 --transfer bt709 --colormatrix bt709",
+			"source": {
+				"title": "GTAV (Twitch)",
+				"frames": "0-239",
+				"terms": "'These video game recordings are placed in the public domain. The recordings may contain copyrighted work which can only be used in compliance with fair use.' (video/derf/twitch/copyright.txt)"
+			},
+			"width": 1920,
+			"height": 1080,
+			"profile": "High",
+			"level": 42,
+			"fps": "60/1",
+			"frames": 240,
+			"bytes": 3293217,
+			"mbps": 6.59,
+			"sha256": "c1e21c65d74207a78ca331f0acf4315e882d5fc621f5d66c3cec0559fd503d28"
+		},
+		"camera-1080p30": {
+			"set": "representative",
+			"weight": 10,
+			"use": "Phone and camera recordings at 1080p30 (hardware encoder, High profile, no B-frames, about 17 Mbps)",
+			"encoder": "h264_videotoolbox -profile:v high -b:v 17M -bf 0 -g 30",
+			"source": {
+				"title": "pedestrian_area (TUM)",
+				"frames": "0-199",
+				"terms": "Technische Universitaet Muenchen test sequence, 'Restrictions of use: No restrictions, Copyright: No Copyright' (ReadMe_1080p.txt)"
+			},
+			"width": 1920,
+			"height": 1080,
+			"profile": "High",
+			"level": 40,
+			"fps": "30",
+			"frames": 200,
+			"bytes": 14338115,
+			"mbps": 17.21,
+			"sha256": "abefc4eb674c7109f250dbb14fa563e09be6e3adc58f3e8c150ce6d25d4dd925"
+		},
+		"camera-2160p30": {
+			"set": "representative",
+			"weight": 5,
+			"use": "Phone and camera recordings at 4K30 (hardware encoder, High profile, no B-frames, about 45 Mbps)",
+			"encoder": "h264_videotoolbox -profile:v high -b:v 45M -bf 0 -g 30",
+			"source": {
+				"title": "park_joy (SVT)",
+				"frames": "0-59",
+				"terms": "SVT test sequence published by VQEG, 'may be redistributed non-commercially' (media.xiph.org/svt/README.txt)"
+			},
+			"width": 3840,
+			"height": 2160,
+			"profile": "High",
+			"level": 51,
+			"fps": "30",
+			"frames": 60,
+			"bytes": 11709666,
+			"mbps": 46.84,
+			"sha256": "9f5242d8077bf2d461c75cce038f8f3ea76de090eb04f00127df73c6cdebdb0d"
+		},
+		"videoconf-720p": {
+			"set": "representative",
+			"weight": 7,
+			"use": "Video calls (WebRTC Constrained Baseline): CAVLC, no B-frames, 1 reference, 720p30 at 1.5 Mbps",
+			"encoder": "x264 --preset veryfast --tune zerolatency --profile baseline --level 3.1 --bitrate 1500 --vbv-maxrate 1500 --vbv-bufsize 1500 --keyint 300 --ref 1 --colorprim bt709 --transfer bt709 --colormatrix bt709",
+			"source": {
+				"title": "FourPeople (Vidyo)",
+				"frames": "0-599",
+				"terms": "labeled 'public domain' by the Xiph.org derf collection"
+			},
+			"width": 1280,
+			"height": 720,
+			"profile": "Constrained Baseline",
+			"level": 31,
+			"fps": "30",
+			"frames": 300,
+			"bytes": 1721729,
+			"mbps": 1.38,
+			"sha256": "c52790443c88a5ddb8a43bb18aad065c96dd6d417a2e11cad3ea32f7a81815c4"
+		},
+		"surveillance-1080p": {
+			"set": "representative",
+			"weight": 5,
+			"use": "Security cameras: fixed camera on traffic, High profile without B-frames, 1 reference, 2 Mbps",
+			"encoder": "x264 --preset faster --profile high --level 4.0 --bframes 0 --ref 1 --bitrate 2000 --vbv-maxrate 2000 --vbv-bufsize 4000 --keyint 50 --colorprim bt709 --transfer bt709 --colormatrix bt709",
+			"source": {
+				"title": "rush_hour (TUM)",
+				"frames": "0-299",
+				"terms": "Technische Universitaet Muenchen test sequence, 'Restrictions of use: No restrictions, Copyright: No Copyright' (ReadMe_1080p.txt)"
+			},
+			"width": 1920,
+			"height": 1080,
+			"profile": "High",
+			"level": 40,
+			"fps": "25/1",
+			"frames": 300,
+			"bytes": 3029172,
+			"mbps": 2.02,
+			"sha256": "f84c3e5db50abc440b605f66cd9d6fefbd69e6f6572bc77dc4e930c84e4a4f7a"
+		},
+		"bluray-1080p24": {
+			"set": "representative",
+			"weight": 5,
+			"use": "Blu-ray and high-quality downloads: scope film letterboxed in 1920x1080, Blu-ray compatible x264 at 25 Mbps, 4 slices, strict B-pyramid, open GOP",
+			"encoder": "x264 --preset slow --tune film --bluray-compat --level 4.1 --bitrate 25000 --vbv-maxrate 40000 --vbv-bufsize 30000 --keyint 24 --slices 4 --b-pyramid strict --open-gop --bframes 3 --ref 4 --sar 1:1 --colorprim bt709 --transfer bt709 --colormatrix bt709",
+			"source": {
+				"title": "Tears of Steel",
+				"frames": "1000-1149",
+				"terms": "(CC) Blender Foundation | mango.blender.org, Creative Commons Attribution 3.0 (https://creativecommons.org/licenses/by/3.0/)"
+			},
+			"width": 1920,
+			"height": 1080,
+			"profile": "High",
+			"level": 41,
+			"fps": "24000/1001",
+			"frames": 150,
+			"bytes": 17537054,
+			"mbps": 22.43,
+			"sha256": "ee8daf2164e1f8ed9f30fad7527b8c45b35b03f78509f414df1d1cf3eb128154"
+		},
+		"intra-cavlc-1080p": {
+			"set": "stress",
+			"weight": 0,
+			"use": "Intra-only with CAVLC, to see intra prediction and residuals without inter prediction and CABAC around them",
+			"encoder": "x264 --preset medium --profile high --no-cabac --keyint 1 --crf 18 --colorprim bt709 --transfer bt709 --colormatrix bt709",
+			"source": {
+				"title": "crowd_run (SVT)",
+				"frames": "0-49",
+				"terms": "SVT test sequence published by VQEG, 'may be redistributed non-commercially' (media.xiph.org/svt/README.txt)"
+			},
+			"width": 1920,
+			"height": 1080,
+			"profile": "High",
+			"level": 42,
+			"fps": "50/1",
+			"frames": 50,
+			"bytes": 12105485,
+			"mbps": 96.84,
+			"sha256": "4146ef8079fd4ac78b83e97fe505ac2a3656cf3097271fa77f4a4fc2151a2758"
+		},
+		"cavlc-1080p": {
+			"set": "stress",
+			"weight": 0,
+			"use": "CAVLC at 1080p with the High profile tools",
+			"encoder": "x264 --preset medium --no-cabac --crf 20 --keyint 50 --colorprim bt709 --transfer bt709 --colormatrix bt709",
+			"source": {
+				"title": "tractor (TUM)",
+				"frames": "0-179",
+				"terms": "Technische Universitaet Muenchen test sequence, 'Restrictions of use: No restrictions, Copyright: No Copyright' (ReadMe_1080p.txt)"
+			},
+			"width": 1920,
+			"height": 1080,
+			"profile": "High",
+			"level": 40,
+			"fps": "25/1",
+			"frames": 180,
+			"bytes": 15700994,
+			"mbps": 17.45,
+			"sha256": "47792994060acfa65053075c2009ed440325c95e7d52281b8bebda632fca4e5e"
+		},
+		"refs16-temporal": {
+			"set": "stress",
+			"weight": 0,
+			"use": "16 references, 8 B-frames with pyramid and temporal direct prediction (reference cache pressure)",
+			"encoder": "x264 --preset slow --ref 16 --bframes 8 --b-pyramid normal --direct temporal --crf 23 --keyint 250 --colorprim bt709 --transfer bt709 --colormatrix bt709",
+			"source": {
+				"title": "Big Buck Bunny",
+				"frames": "3000-3239",
+				"terms": "(c) copyright 2008, Blender Foundation | www.bigbuckbunny.org, Creative Commons Attribution 3.0 (https://creativecommons.org/licenses/by/3.0/)"
+			},
+			"width": 1920,
+			"height": 1080,
+			"profile": "High",
+			"level": 51,
+			"fps": "24",
+			"frames": 240,
+			"bytes": 2396918,
+			"mbps": 1.92,
+			"sha256": "ae8d501c209570a11e89c9456c10196a9e6c82fceeff85a5f4d1ba294926058f"
+		},
+		"slices8-1080p": {
+			"set": "stress",
+			"weight": 0,
+			"use": "Best case for parallelism within a picture: 8 slices per picture, as hardware and broadcast encoders produce",
+			"encoder": "x264 --preset medium --profile high --level 4.0 --slices 8 --bitrate 8000 --vbv-maxrate 10000 --vbv-bufsize 10000 --keyint 50 --colorprim bt709 --transfer bt709 --colormatrix bt709",
+			"source": {
+				"title": "tractor (TUM)",
+				"frames": "0-239",
+				"terms": "Technische Universitaet Muenchen test sequence, 'Restrictions of use: No restrictions, Copyright: No Copyright' (ReadMe_1080p.txt)"
+			},
+			"width": 1920,
+			"height": 1080,
+			"profile": "High",
+			"level": 40,
+			"fps": "25/1",
+			"frames": 240,
+			"bytes": 9504427,
+			"mbps": 7.92,
+			"sha256": "818168ff6a0dd1fb8fd7b63f535b7f98eb006d527f8bf8804f855ed5f5f6faf4"
+		},
+		"intra-refresh-1080p60": {
+			"set": "stress",
+			"weight": 0,
+			"use": "Worst case for parallelism: low-latency game streaming with periodic intra refresh, i.e. no I frames, 1 slice, a single chain of P frames",
+			"encoder": "x264 --preset veryfast --tune zerolatency --profile high --level 4.2 --intra-refresh --bitrate 6000 --vbv-maxrate 6000 --vbv-bufsize 3000 --keyint 60 --colorprim bt709 --transfer bt709 --colormatrix bt709",
+			"source": {
+				"title": "GTAV (Twitch)",
+				"frames": "0-239",
+				"terms": "'These video game recordings are placed in the public domain. The recordings may contain copyrighted work which can only be used in compliance with fair use.' (video/derf/twitch/copyright.txt)"
+			},
+			"width": 1920,
+			"height": 1080,
+			"profile": "High",
+			"level": 42,
+			"fps": "60/1",
+			"frames": 240,
+			"bytes": 3113130,
+			"mbps": 6.23,
+			"sha256": "c1029387d09b5cd3e651d15fb7bd8121a822dd5dbe9e80291ec0c3fa935a5d68"
+		},
+		"broadcast-1080i-mbaff": {
+			"set": "stress",
+			"weight": 0,
+			"use": "Broadcast TV and AVCHD camcorders at 1080i25 with MBAFF (x264 interlaced): High, 3 B-frames, 12-frame GOP, 12 Mb/s",
+			"encoder": "x264 --preset medium --profile high --level 4.0 --tff --bitrate 12000 --vbv-maxrate 15000 --vbv-bufsize 15000 --keyint 12 --bframes 3 --colorprim bt709 --transfer bt709 --colormatrix bt709",
+			"source": {
+				"title": "crowd_run (SVT)",
+				"frames": "0-149",
+				"terms": "SVT test sequence published by VQEG, 'may be redistributed non-commercially' (media.xiph.org/svt/README.txt)"
+			},
+			"width": 1920,
+			"height": 1080,
+			"profile": "High",
+			"level": 40,
+			"fps": "50/2",
+			"frames": 75,
+			"bytes": 4741675,
+			"mbps": 12.64,
+			"sha256": "87d1efd885baee4de1ef56b25da58f83c9adb1966bbd5c336c3ef0d7e2a2e819"
+		},
+		"hi10-1080p": {
+			"set": "stress",
+			"weight": 0,
+			"use": "High 10 (10-bit anime encodes, some broadcast and HDR): VOD settings",
+			"encoder": "x264 --preset slow --profile high10 --output-depth 10 --crf 20 --vbv-maxrate 8000 --vbv-bufsize 16000 --keyint 48 --colorprim bt709 --transfer bt709 --colormatrix bt709",
+			"source": {
+				"title": "Big Buck Bunny",
+				"frames": "3000-3239",
+				"terms": "(c) copyright 2008, Blender Foundation | www.bigbuckbunny.org, Creative Commons Attribution 3.0 (https://creativecommons.org/licenses/by/3.0/)"
+			},
+			"width": 1920,
+			"height": 1080,
+			"profile": "High 10",
+			"level": 50,
+			"fps": "24",
+			"frames": 240,
+			"bytes": 5290437,
+			"mbps": 4.23,
+			"sha256": "6b983ecec3b0387bac0ff8ca9444b1543ace65f3ebdcb8a53ba99d9f4ba4ba18"
+		},
+		"longgop-1080p-422-10": {
+			"set": "stress",
+			"weight": 0,
+			"use": "Broadcast contribution and professional cameras (XAVC-L): 4:2:2 10-bit long GOP, 50 Mb/s",
+			"encoder": "x264 --preset medium --profile high422 --output-depth 10 --output-csp i422 --bitrate 50000 --vbv-maxrate 50000 --vbv-bufsize 50000 --keyint 50 --bframes 2 --colorprim bt709 --transfer bt709 --colormatrix bt709",
+			"source": {
+				"title": "pedestrian_area (TUM)",
+				"frames": "0-99",
+				"terms": "Technische Universitaet Muenchen test sequence, 'Restrictions of use: No restrictions, Copyright: No Copyright' (ReadMe_1080p.txt)"
+			},
+			"width": 1920,
+			"height": 1080,
+			"profile": "High 4:2:2",
+			"level": 40,
+			"fps": "25/1",
+			"frames": 100,
+			"bytes": 24833826,
+			"mbps": 49.67,
+			"sha256": "9b6953635ae6f1de67d08f148015575e08149394b3ed60ec7282d82ce2db3de1"
+		},
+		"screen-1080p-444": {
+			"set": "stress",
+			"weight": 0,
+			"use": "Screen sharing and RGB content: 4:4:4 8-bit lossy (High 4:4:4 Predictive)",
+			"encoder": "x264 --preset medium --profile high444 --output-csp i444 --crf 20 --keyint 48 --colorprim bt709 --transfer bt709 --colormatrix bt709",
+			"source": {
+				"title": "Big Buck Bunny",
+				"frames": "3000-3239",
+				"terms": "(c) copyright 2008, Blender Foundation | www.bigbuckbunny.org, Creative Commons Attribution 3.0 (https://creativecommons.org/licenses/by/3.0/)"
+			},
+			"width": 1920,
+			"height": 1080,
+			"profile": "High 4:4:4 Predictive",
+			"level": 40,
+			"fps": "24",
+			"frames": 240,
+			"bytes": 4693308,
+			"mbps": 3.75,
+			"sha256": "0ae15ce7bc1ed720f9cf2ab354173bacc2ae7bd528bf903c7e961c4f25b55414"
+		},
+		"lossless-1080p-444": {
+			"set": "stress",
+			"weight": 0,
+			"use": "Lossless recording (OBS lossless, capture): x264 ultrafast QP 0 in 4:4:4, i.e. CAVLC with transform bypass",
+			"encoder": "x264 --preset ultrafast --output-csp i444 --qp 0 --keyint 60 --colorprim bt709 --transfer bt709 --colormatrix bt709",
+			"source": {
+				"title": "Big Buck Bunny",
+				"frames": "3000-3023",
+				"terms": "(c) copyright 2008, Blender Foundation | www.bigbuckbunny.org, Creative Commons Attribution 3.0 (https://creativecommons.org/licenses/by/3.0/)"
+			},
+			"width": 1920,
+			"height": 1080,
+			"profile": "High 4:4:4 Predictive",
+			"level": 40,
+			"fps": "24",
+			"frames": 24,
+			"bytes": 22997103,
+			"mbps": 183.98,
+			"sha256": "f4d5a06f43f6f78937a0ca23fd7c407bf657f69b6650f2ee6be671569c4e7564"
+		},
+		"mono-1080p-400": {
+			"set": "stress",
+			"weight": 0,
+			"use": "Monochrome video (infrared surveillance, medical): chroma_format_idc 0",
+			"encoder": "x264 --preset faster --profile high --output-csp i400 --bframes 0 --ref 1 --bitrate 1500 --vbv-maxrate 1500 --vbv-bufsize 3000 --keyint 50 --colorprim bt709 --transfer bt709 --colormatrix bt709",
+			"source": {
+				"title": "rush_hour (TUM)",
+				"frames": "0-299",
+				"terms": "Technische Universitaet Muenchen test sequence, 'Restrictions of use: No restrictions, Copyright: No Copyright' (ReadMe_1080p.txt)"
+			},
+			"width": 1920,
+			"height": 1080,
+			"profile": "High",
+			"level": 40,
+			"fps": "25/1",
+			"frames": 300,
+			"bytes": 2239672,
+			"mbps": 1.49,
+			"sha256": "41a670803240744d80c020ccf96e4859c7787cdaa83b35ff39ccc1708f533d4f"
+		},
+		"hi444-14bit": {
+			"set": "stress",
+			"weight": 0,
+			"use": "14-bit 4:4:4, the deepest samples of H.264 and the widest intermediate values (High 4:4:4 Predictive), from the JM reference encoder",
+			"encoder": "JM lencod ProfileIDC=244 LevelIDC=50 YUVFormat=3 SourceBitDepthLuma=14 SourceBitDepthChroma=14 OutputBitDepthLuma=14 OutputBitDepthChroma=14 IntraPeriod=15 NumberBFrames=1 NumberReferenceFrames=2 SearchMode=3 RDOptimization=0 QPISlice=10 QPPSlice=12 QPBSlice=14 Transform8x8Mode=1",
+			"source": {
+				"title": "Tears of Steel",
+				"frames": "6500-6529",
+				"terms": "(CC) Blender Foundation | mango.blender.org, Creative Commons Attribution 3.0 (https://creativecommons.org/licenses/by/3.0/)"
+			},
+			"width": 1920,
+			"height": 800,
+			"profile": "High 4:4:4 Predictive",
+			"level": 50,
+			"fps": "24",
+			"frames": 30,
+			"bytes": 22088562,
+			"mbps": 141.37,
+			"sha256": "436e7d7fecb2c1337499082043eae2526c980f00b1064acbdf6b056016990cae"
+		},
+		"mvc-bluray": {
+			"set": "stress",
+			"weight": 0,
+			"use": "Stereo 3D Blu-ray (MVC, 2 views, FRIMEncoder): access units of both views interleaved as on the disc, unchanged, from a GOP start 4 min into the film",
+			"encoder": "access units of the Blu-ray, interleaved and trimmed",
+			"source": {
+				"title": "Big Buck Bunny 3D (NTM-3D Blu-ray)",
+				"frames": "5776-5925",
+				"terms": "Big Buck Bunny 3D Subtitle Demo by NTM-3D (archive.org/details/big_buck_bunny-3d_subtitle_demo_ntm-3d), Creative Commons Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/), from Big Buck Bunny (c) copyright 2008, Blender Foundation | www.bigbuckbunny.org, Creative Commons Attribution 3.0"
+			},
+			"width": 1920,
+			"height": 1080,
+			"profile": "High",
+			"level": 40,
+			"fps": "24000/1001",
+			"frames": 150,
+			"bytes": 25218024,
+			"mbps": 32.25,
+			"sha256": "74f6577c98d02fbc15b69fbbfe2e42639ae97c27a99289ec8db2e4b6f24ca4bc"
+		}
+	},
+	"tools": {
+		"x264": "x264 0.165.3222 b35605a",
+		"ffmpeg": "ffmpeg version 9.0.2 Copyright (c) 2000-2026 the FFmpeg developers",
+		"os": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+		"machine": "Apple M5"
+	}
+}
